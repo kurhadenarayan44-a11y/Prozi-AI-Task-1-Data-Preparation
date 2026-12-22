@@ -131,4 +131,4 @@ Organization: Prozi Technologies
 Program: Artificial Intelligence Internship
 Task: Task 1 – Data Preparation
 
-Learning, building, and improving my practical skills in Artificial Intelligence and Data Science.
+
